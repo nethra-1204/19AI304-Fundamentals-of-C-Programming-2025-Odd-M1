@@ -53,7 +53,8 @@ int main()
 }
 
 # Output:
-<img width="1920" height="1080" alt="Screenshot (225)" src="https://github.com/user-attachments/assets/659c8d64-d269-4893-bf33-0bc77525a508" />
+<img width="701" height="542" alt="image" src="https://github.com/user-attachments/assets/0787ee49-d889-40fd-a975-ede01c9b2426" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -104,7 +105,8 @@ int main()
 }
 
 # Output:
-<img width="1372" height="553" alt="Screenshot 2026-12-12 232611" src="https://github.com/user-attachments/assets/02be1091-4169-416b-8c66-a1e00b94a97c" />
+<img width="547" height="270" alt="image" src="https://github.com/user-attachments/assets/25ebf0ae-b8e8-4387-a761-1408f8fa613f" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -150,7 +152,8 @@ int main()
 }
 
 # Output:
-<img width="1287" height="645" alt="Screenshot 2026-12-12 232759" src="https://github.com/user-attachments/assets/26875a06-d5b8-4d2f-bbd1-99c43cd9d159" />
+<img width="368" height="258" alt="image" src="https://github.com/user-attachments/assets/d13be540-3eaa-45f5-806a-3213036bb451" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -230,7 +233,8 @@ int main()
 }
 
 # Output:
-<img width="1412" height="610" alt="Screenshot 2026-12-12 233015" src="https://github.com/user-attachments/assets/87df8658-7f83-4b62-ba66-9c3f8f592cf5" />
+<img width="387" height="596" alt="image" src="https://github.com/user-attachments/assets/2f672636-4a8d-4589-b9a8-012a40893a31" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -301,7 +305,8 @@ int main()
 }
 
 # Output:
-<img width="1346" height="620" alt="Screenshot 2026-12-12 233138" src="https://github.com/user-attachments/assets/e6a5a9e6-9711-4009-885e-6bda79f014e0" />
+<img width="387" height="172" alt="image" src="https://github.com/user-attachments/assets/44910eb8-e368-4c0e-8ef4-756850806415" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
